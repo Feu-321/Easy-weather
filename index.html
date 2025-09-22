@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天气预报查询</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌤️ 天气预报查询</h1>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <input type="text" id="city-input" placeholder="输入城市名称，如：北京" />
+                <button id="search-btn">查询天气</button>
+            </div>
+
+            <div id="weather-result" class="weather-card hidden">
+                <div class="weather-header">
+                    <h2 id="city-name"></h2>
+                    <div class="temperature">
+                        <span id="temp"></span>°C
+                    </div>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail-item">
+                        <span>🌡️ 体感温度</span>
+                        <span id="feels-like"></span>°C
+                    </div>
+                    <div class="detail-item">
+                        <span>💧 湿度</span>
+                        <span id="humidity"></span>%
+                    </div>
+                    <div class="detail-item">
+                        <span>💨 风速</span>
+                        <span id="wind-speed"></span> m/s
+                    </div>
+                    <div class="detail-item">
+                        <span>☁️ 天气状况</span>
+                        <span id="weather-desc"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="error-message" class="error hidden">
+                抱歉，找不到该城市的天气信息，请检查城市名称是否正确。
+            </div>
+
+            <div id="loading" class="loading hidden">
+                正在获取天气数据...
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
